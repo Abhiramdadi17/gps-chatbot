@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(python -c \"import groq; print\\(dir\\(groq\\)\\)\")",
+      "Bash(dir \"d:\\\\gps chatbot\\\\frontend\\\\src\" /s /b /a-d)",
+      "Bash(findstr /i \"\\\\.jsx \\\\.tsx \\\\.js \\\\.ts\")",
+      "Bash(npx vite *)"
+    ]
+  }
+}
